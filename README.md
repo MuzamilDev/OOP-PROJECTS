@@ -1,2 +1,2 @@
 # OOP-PROJECTS
-Here I have Included all OOP concepts which I have read
+Here I have Included oop projects during university. You can also contribute.
